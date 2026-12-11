@@ -26,32 +26,6 @@ export const caterers = [
     ]
   },
 
-  {
-    id: "chai-lije-ventures",
-    name: "Chai Lije Ventures Pvt Ltd",
-    image: "https://images.unsplash.com/photo-1555244162-803834f70033?w=800&q=80",
-    location: "197, Old Vasavi Nagar Colony, Karkhana, Secunderabad, Hyderabad",
-    rating: 4.9,
-    reviews: 30,
-    foodType: "Veg & Non-Veg",
-    startingPriceVeg: 350,
-    startingPriceNonVeg: 500,
-    experience: "10+ Years",
-    established: "2016",
-    teamSize: "5-15",
-    serviceRadius: "40 km",
-    guestCapacity: "1000",
-    languages: "English, Hindi, Telugu",
-    cuisines: ["High Tea", "Bakery and Patisserie"],
-    services: ["Event Catering", "Corporate Catering", "Party Catering"],
-    description: "Chai Lije Ventures Pvt Ltd provides catering and food services for large-scale events and celebrations.",
-    highlights: [
-      "High tea services",
-      "Bakery and patisserie",
-      "Large event capacity",
-      "Professional catering service"
-    ]
-  },
 
   {
     id: "bhavani-foods-caterings",
