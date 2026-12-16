@@ -10,8 +10,7 @@ export const caterers = [
   phone: "8790417644",
   contactPerson: "M S RAJASHEKAR",
   foodType: "Corporate Caterer",
-  startingPriceVeg: 500,
-  startingPriceNonVeg: 750,
+  startingPriceVeg: 200,
   experience: "10 Years",
   established: "2016",
   teamSize: "100+",
@@ -125,7 +124,7 @@ highlights: [
   {
     id: "bhavani-foods-caterings",
     name: "Bhavani Foods and Caterings",
-    image: "https://plus.unsplash.com/premium_photo-1723291340092-2eb79b9b878a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGZvb2QlMjBjYXRlcmluZ3xlbnwwfHwwfHx8MA%3D%3D",
+    image: "https://www.shreebhavanicaterers.com/b-logo.png",
     location: "Karimnagar, Telangana",
     rating: 4.9,
     reviews: 30,
@@ -151,7 +150,7 @@ highlights: [
   {
     id: "taste-telangana",
     name: "Taste of Telangana",
-    image: "https://images.unsplash.com/photo-1544148103-0773bf10d330?w=800&q=80",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXgYgGElIWX65MzhO4v55wNOlwk3q5pgcCWhuf4HRp4Q&s=10",
     location: "Secunderabad, Hyderabad",
     rating: 4.6,
     reviews: 28,
